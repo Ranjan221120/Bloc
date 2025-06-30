@@ -8,7 +8,7 @@ import 'view/home/bloc/switchBloc/switch_bloc.dart';
 
 void mainCommon({required Environment env}){
   EnvConfig(env: env);
-  EnvConfig.setUpEnv(env: env);
+  EnvConfig.setUpEnv();
   runApp(const MyApp());
 }
 

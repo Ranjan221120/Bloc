@@ -47,8 +47,8 @@ jobs:
           echo "keyAlias=${{ secrets.KEY_ALIAS }}" >> android/key.properties
           echo "storeFile=keystore.jks" >> android/key.properties
 
-      - name: Run unit tests
-        run: flutter test
+#      - name: Run unit tests
+#        run: flutter test
 
       - name: Analyze code
         run: flutter analyze

@@ -28,7 +28,7 @@ class EnvConfig {
     return _instance!;
   }
 
-  static setUpEnv({required Environment env}) {
+  static setUpEnv() {
     switch (instance.env) {
       case Environment.staging:
         baseUrl = "https://staging.url/api";
