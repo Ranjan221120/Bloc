@@ -4,12 +4,12 @@ import 'app_colors.dart';
 import 'custom_button.dart';
 
 class ExceptionWidget extends StatelessWidget {
-  IconData icon;
-  Color? iconColor,btnColor;
-  double iconSize;
-  String exceptionMsg,btnTitle;
-  VoidCallback? onPress;
-  ExceptionWidget(
+  final IconData icon;
+  final Color? iconColor,btnColor;
+  final double iconSize;
+  final String exceptionMsg,btnTitle;
+  final VoidCallback? onPress;
+  const ExceptionWidget(
       {super.key,
       required this.exceptionMsg,
       required this.icon,

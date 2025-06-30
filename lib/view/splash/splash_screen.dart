@@ -1,12 +1,8 @@
-import 'package:bloc_architecture/view/splash/bloc/splash_bloc.dart';
-import 'package:bloc_architecture/view/splash/bloc/splash_state.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../config/component/app_colors.dart';
 import '../../config/component/exception_widget.dart';
 import '../../services/splash_services.dart';
-import 'bloc/splash_event.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -38,9 +34,6 @@ class _SplashScreenState extends State<SplashScreen> {
               iconSize: 70,
               btnTitle: "Splash Screen",
               btnColor: AppColors.blueAccent,
-                onPress: () {
-                  context.read<SplashBloc>().add(SplashButtonClick());
-                },
             ),
         ],
       ),
