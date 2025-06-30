@@ -1,16 +1,13 @@
-# bloc_architecture
+# Bloc Architecture
 
-A new Flutter project.
+This is a sample Flutter application demonstrating **BLoC (Business Logic Component)** pattern for effective state management.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Clean separation of business logic and UI
+- BLoC for reactive state management
+- Follows best practices for scalability and testability
 
 For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
+[online tutorial video](https://www.youtube.com/watch?v=gbkatO3QvKk&list=PLFyjjoCMAPtw1HIhSkgL92ONy5wEsermo)
 samples, guidance on mobile development, and a full API reference.
