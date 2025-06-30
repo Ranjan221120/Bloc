@@ -12,7 +12,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [ ubuntu-latest, macos-latest ]
+        os: [ window-latest, ubuntu-latest, macos-latest ]
 
     steps:
         #1 Checkout Repository

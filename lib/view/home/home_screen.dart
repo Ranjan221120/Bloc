@@ -22,9 +22,13 @@ class _HomeScreenState extends State<HomeScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            SizedBox(height: 50,),
+            SizedBox(
+              height: 50,
+            ),
             profile(),
-            SizedBox(height: 20,),
+            SizedBox(
+              height: 20,
+            ),
             Flexible(child: homeWidgets())
           ],
         ),
@@ -39,11 +43,19 @@ class _HomeScreenState extends State<HomeScreen> {
         spacing: 10,
         children: [
           CircleAvatar(
-            radius:18,
+            radius: 18,
             backgroundColor: Colors.white,
-            child: Icon(Icons.person,color: Colors.black,size:30,),
+            child: Icon(
+              Icons.person,
+              color: Colors.black,
+              size: 30,
+            ),
           ),
-          Text("Hi, ${EnvConfig.envName}", style: TextStyle(color: Colors.white,fontSize: 20,fontWeight: FontWeight.bold),),
+          Text(
+            "Hi, ${EnvConfig.envName}",
+            style: TextStyle(
+                color: Colors.white, fontSize: 20, fontWeight: FontWeight.bold),
+          ),
           Spacer(),
           switchWidget()
         ],
@@ -54,42 +66,43 @@ class _HomeScreenState extends State<HomeScreen> {
   homeWidgets() {
     return Container(
       decoration: BoxDecoration(
-        color: Colors.grey,
-        borderRadius: BorderRadius.only(topLeft: Radius.circular(15),topRight: Radius.circular(15))
-      ),
+          color: Colors.grey,
+          borderRadius: BorderRadius.only(
+              topLeft: Radius.circular(15), topRight: Radius.circular(15))),
       child: GridView.builder(
-          gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-              crossAxisCount: 2,
-              childAspectRatio: 1.2,
-              crossAxisSpacing:30,
-              mainAxisSpacing:15),
-          padding: EdgeInsets.symmetric(horizontal: 16,vertical: 12),
-          itemCount: 5,
-          itemBuilder: (context, index) {
-            return Container(
-                decoration: BoxDecoration(
-                    color: Colors.white,
-                    borderRadius: BorderRadius.all(Radius.circular(20))
-                )
-            );
-          },),
+        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+            crossAxisCount: 2,
+            childAspectRatio: 1.2,
+            crossAxisSpacing: 30,
+            mainAxisSpacing: 15),
+        padding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+        itemCount: 5,
+        itemBuilder: (context, index) {
+          return Container(
+              decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.all(Radius.circular(20))));
+        },
+      ),
     );
   }
 
   switchWidget() {
-    return BlocBuilder<SwitchBloc,SwitchState>(builder: (context, state) {
-      return Switch(
-        value: state.isSwitch??false,
-        onChanged: (value) {
-          context.read<SwitchBloc>().add(EnableDisableSwitch());
-        },
-        padding: EdgeInsets.zero,
-        activeTrackColor:Colors.lightBlueAccent,
-        inactiveTrackColor: Colors.red,
-        thumbColor: WidgetStatePropertyAll(Colors.white),
-        inactiveThumbColor: Colors.white,
-        materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-      );
-    },);
+    return BlocBuilder<SwitchBloc, SwitchState>(
+      builder: (context, state) {
+        return Switch(
+          value: state.isSwitch ?? false,
+          onChanged: (value) {
+            context.read<SwitchBloc>().add(EnableDisableSwitch());
+          },
+          padding: EdgeInsets.zero,
+          activeTrackColor: Colors.lightBlueAccent,
+          inactiveTrackColor: Colors.red,
+          thumbColor: WidgetStatePropertyAll(Colors.white),
+          inactiveThumbColor: Colors.white,
+          materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+        );
+      },
+    );
   }
 }
