@@ -22,8 +22,8 @@ class _LoginScreenState extends State<LoginScreen> {
               ExceptionWidget(
                 exceptionMsg:
                 "Login Screen",
-                icon: Icons.hexagon,
-                iconColor: AppColors.buttonColor,
+                icon: Icons.catching_pokemon,
+                iconColor: AppColors.red,
                 iconSize: 70,
                 btnTitle: "Login Screen",
                 onPress: () {

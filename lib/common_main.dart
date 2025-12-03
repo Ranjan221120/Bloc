@@ -3,8 +3,10 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'config/Routes/route.dart';
 import 'config/Routes/routes_name.dart';
+import 'config/utils/image_picker_utils.dart';
 import 'environment/env_config.dart';
 import 'view/home/bloc/switchBloc/switch_bloc.dart';
+import 'view/imagePicker/bloc/image_bloc.dart';
 
 void mainCommon({required Environment env}){
   EnvConfig(env: env);
@@ -18,8 +20,11 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return BlocProvider(
-      create:(context) => SwitchBloc(),
+    return MultiBlocProvider(
+      providers: [
+        BlocProvider(create:(context) => SwitchBloc()),
+        BlocProvider(create:(context) => ImageBloc(ImagePickerUtils()))
+      ],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
