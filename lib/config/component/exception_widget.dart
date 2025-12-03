@@ -11,11 +11,11 @@ class ExceptionWidget extends StatelessWidget {
   final VoidCallback? onPress;
   const ExceptionWidget(
       {super.key,
-      required this.exceptionMsg,
+      this.exceptionMsg="",
       required this.icon,
       this.iconSize=50.0,
       this.onPress,
-        this.btnColor,
+      this.btnColor,
       this.btnTitle="Retry",
       this.iconColor});
 

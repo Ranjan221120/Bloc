@@ -1,8 +1,13 @@
-class SwitchState{
-  bool? isSwitch;
-  SwitchState({this.isSwitch=false});
+class SwitchState {
+  bool isSwitch;
+  double slider;
 
-  SwitchState copyWith({bool? isSwitch}){
-    return SwitchState(isSwitch: isSwitch??this.isSwitch);
+  SwitchState({this.isSwitch = false, this.slider = 0.0});
+
+  SwitchState copyWith({bool? isSwitch, double? slider}) {
+    return SwitchState(
+        isSwitch: isSwitch ?? this.isSwitch,
+        slider: slider ?? this.slider
+    );
   }
 }

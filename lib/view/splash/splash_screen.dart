@@ -28,12 +28,10 @@ class _SplashScreenState extends State<SplashScreen> {
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
               ExceptionWidget(
-              exceptionMsg: "Splash Screen",
-              icon: Icons.smart_display_rounded,
-              iconColor: AppColors.red,
-              iconSize: 70,
-              btnTitle: "Splash Screen",
-              btnColor: AppColors.blueAccent,
+              icon: Icons.hexagon,
+              iconColor: AppColors.buttonColor,
+              iconSize: 150,
+              btnTitle:"Splash Screen",
             ),
         ],
       ),
